@@ -1,7 +1,6 @@
 To ensure that your air conditioner lasts as long as possible, it is necessary to undertake routine maintenance duties. Filter replacement is one of the most critical things you can do to keep your air conditioner running well. A technician from our company will gladly demonstrate the process for you the next time they visit your home for repairs, an inspection or a replacement of your AC system.
 
 What's the big deal about a clogged air conditioner filter? Why is it so easy to get dirty? For a clearer understanding of the topic and the importance of routine filter replacements, read the following points from [air conditioning installation services](https://www.sunsethc.com/air-conditioning/ac-installation/).
-[AC filter](https://filterbuy.com/)
 
 
 Exactly what are the functions of the air filters in an air conditioner?
@@ -10,7 +9,7 @@ There are several parts to an AC system. For the system to work, each of these c
 
 Many pollutants and particles can be found in the surrounding air at any given time. One or more of your system's components may malfunction if these pollutants are allowed to enter.
 
-Because of this, an AC filter is an essential component of your air conditioner. These pollutants are kept out of the system by this device. the outcome? Consistent performance.
+Because of this, an [AC filter](https://filterbuy.com/) is an essential component of your air conditioner. These pollutants are kept out of the system by this device. the outcome? Consistent performance.
 
 What happens if my air conditioner's filter is clogged?
 
